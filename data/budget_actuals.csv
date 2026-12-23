@@ -1,0 +1,97 @@
+month,line,type,budget,actual
+2026-01,Subscription revenue,Revenue,210000,199000
+2026-01,Services revenue,Revenue,65000,70400
+2026-01,Salaries,Cost,118000,118800
+2026-01,Contractors,Cost,22000,26700
+2026-01,Software,Cost,14000,14800
+2026-01,Travel,Cost,6000,4800
+2026-01,Marketing,Cost,24000,24500
+2026-01,Facilities,Cost,15000,15000
+2026-02,Subscription revenue,Revenue,212500,206200
+2026-02,Services revenue,Revenue,65300,71500
+2026-02,Salaries,Cost,118000,121400
+2026-02,Contractors,Cost,22000,26000
+2026-02,Software,Cost,14100,14400
+2026-02,Travel,Cost,6000,4900
+2026-02,Marketing,Cost,24000,23800
+2026-02,Facilities,Cost,15000,15000
+2026-03,Subscription revenue,Revenue,215100,208800
+2026-03,Services revenue,Revenue,65700,72100
+2026-03,Salaries,Cost,118000,120500
+2026-03,Contractors,Cost,22000,25300
+2026-03,Software,Cost,14300,15200
+2026-03,Travel,Cost,6000,4800
+2026-03,Marketing,Cost,24000,24100
+2026-03,Facilities,Cost,15000,15000
+2026-04,Subscription revenue,Revenue,217700,215700
+2026-04,Services revenue,Revenue,66000,72400
+2026-04,Salaries,Cost,118000,120500
+2026-04,Contractors,Cost,22000,25700
+2026-04,Software,Cost,14400,15000
+2026-04,Travel,Cost,6000,4800
+2026-04,Marketing,Cost,24000,23900
+2026-04,Facilities,Cost,15000,15000
+2026-05,Subscription revenue,Revenue,220300,208600
+2026-05,Services revenue,Revenue,66300,72000
+2026-05,Salaries,Cost,118000,117100
+2026-05,Contractors,Cost,22000,26000
+2026-05,Software,Cost,14600,15300
+2026-05,Travel,Cost,6000,4900
+2026-05,Marketing,Cost,24000,23800
+2026-05,Facilities,Cost,15000,15000
+2026-06,Subscription revenue,Revenue,222900,212600
+2026-06,Services revenue,Revenue,66600,70800
+2026-06,Salaries,Cost,118000,117400
+2026-06,Contractors,Cost,22000,25600
+2026-06,Software,Cost,14700,15300
+2026-06,Travel,Cost,6000,4700
+2026-06,Marketing,Cost,24000,24800
+2026-06,Facilities,Cost,15000,15000
+2026-07,Subscription revenue,Revenue,225600,220200
+2026-07,Services revenue,Revenue,67000,72900
+2026-07,Salaries,Cost,118000,122600
+2026-07,Contractors,Cost,22000,25900
+2026-07,Software,Cost,14900,15700
+2026-07,Travel,Cost,6000,4800
+2026-07,Marketing,Cost,24000,25000
+2026-07,Facilities,Cost,15000,15000
+2026-08,Subscription revenue,Revenue,228300,222200
+2026-08,Services revenue,Revenue,67300,71000
+2026-08,Salaries,Cost,118000,122200
+2026-08,Contractors,Cost,22000,26500
+2026-08,Software,Cost,15000,15700
+2026-08,Travel,Cost,6000,4900
+2026-08,Marketing,Cost,24000,23900
+2026-08,Facilities,Cost,15000,15000
+2026-09,Subscription revenue,Revenue,231000,227900
+2026-09,Services revenue,Revenue,67600,74400
+2026-09,Salaries,Cost,118000,121400
+2026-09,Contractors,Cost,22000,26300
+2026-09,Software,Cost,15200,15600
+2026-09,Travel,Cost,6000,4800
+2026-09,Marketing,Cost,24000,24700
+2026-09,Facilities,Cost,15000,15000
+2026-10,Subscription revenue,Revenue,233800,
+2026-10,Services revenue,Revenue,68000,
+2026-10,Salaries,Cost,118000,
+2026-10,Contractors,Cost,22000,
+2026-10,Software,Cost,15300,
+2026-10,Travel,Cost,6000,
+2026-10,Marketing,Cost,24000,
+2026-10,Facilities,Cost,15000,
+2026-11,Subscription revenue,Revenue,236600,
+2026-11,Services revenue,Revenue,68300,
+2026-11,Salaries,Cost,118000,
+2026-11,Contractors,Cost,22000,
+2026-11,Software,Cost,15500,
+2026-11,Travel,Cost,6000,
+2026-11,Marketing,Cost,24000,
+2026-11,Facilities,Cost,15000,
+2026-12,Subscription revenue,Revenue,239400,
+2026-12,Services revenue,Revenue,68700,
+2026-12,Salaries,Cost,118000,
+2026-12,Contractors,Cost,22000,
+2026-12,Software,Cost,15600,
+2026-12,Travel,Cost,6000,
+2026-12,Marketing,Cost,24000,
+2026-12,Facilities,Cost,15000,
